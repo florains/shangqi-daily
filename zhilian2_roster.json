@@ -1,0 +1,764 @@
+﻿{
+    "project":  {
+                    "id":  6120,
+                    "identifier":  "r3108002",
+                    "code":  "R3108002",
+                    "name":  "HS3102A-上汽ZP22 MCE域控",
+                    "platform":  "UIS7870L"
+                },
+    "feishu_chat":  {
+                        "name":  "软件智联二部",
+                        "chat_id":  "oc_e7c8b5d5ab3dcce1594b60ea1e945b21",
+                        "user_total":  86
+                    },
+    "updated_at":  "2026-12-30",
+    "member_count":  64,
+    "members":  [
+                    {
+                        "feishu_name":  "徐伟富",
+                        "open_id":  "ou_974cc2bad40c8850e96f7b4e333b1e23",
+                        "redmine_id":  156,
+                        "redmine_name":  "X徐伟富",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "王陈一杰",
+                        "open_id":  "ou_1f87e41a57c0caf6fad74ac87f5b71c7",
+                        "redmine_id":  265,
+                        "redmine_name":  "W王陈一杰",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "范建军",
+                        "open_id":  "ou_bcee99ef7b0e4bf43ab57ae43b6371ec",
+                        "redmine_id":  390,
+                        "redmine_name":  "F范建军",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-1",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-1"
+                    },
+                    {
+                        "feishu_name":  "万锐",
+                        "open_id":  "ou_a6a1d59dfaa3d44ae4477b7258c52d69",
+                        "redmine_id":  437,
+                        "redmine_name":  "W万锐",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "陈宙",
+                        "open_id":  "ou_836838fb82d465e770eaf755f2fc4f67",
+                        "redmine_id":  514,
+                        "redmine_name":  "C陈宙",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "肖勇",
+                        "open_id":  "ou_efc00b0f1e8a851c5a4e0596ef562993",
+                        "redmine_id":  622,
+                        "redmine_name":  "X肖勇",
+                        "roles":  "软件系统工程师(SSE)/软件项目负责人(SPL)/软件测试负责人",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "刘海肖",
+                        "open_id":  "ou_a32f9d2a6202852fa148792bc76a41c0",
+                        "redmine_id":  819,
+                        "redmine_name":  "L刘海肖",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "公共组",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-公共组"
+                    },
+                    {
+                        "feishu_name":  "周爱琴",
+                        "open_id":  "ou_58f3693970d0bf680ba5349184aa3000",
+                        "redmine_id":  1165,
+                        "redmine_name":  "Z周爱琴",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "潘柏宇",
+                        "open_id":  "ou_d0daecf3666d1641a82ade9464ab8584",
+                        "redmine_id":  1187,
+                        "redmine_name":  "P潘柏宇",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "潘超强",
+                        "open_id":  "ou_b0d21e967a908a04e344db2f0a18e473",
+                        "redmine_id":  1201,
+                        "redmine_name":  "P潘超强",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "张周立",
+                        "open_id":  "ou_c187023c157a6807ee5bdae16d84d1df",
+                        "redmine_id":  1422,
+                        "redmine_name":  "Z张周立",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-7",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-7"
+                    },
+                    {
+                        "feishu_name":  "王志远",
+                        "open_id":  "ou_bc5b336326f0e6ee0280724ffcc1bbac",
+                        "redmine_id":  1455,
+                        "redmine_name":  "W王志远",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "朱世增",
+                        "open_id":  "ou_2b5cea5baf0145b9fef87816ca331282",
+                        "redmine_id":  2090,
+                        "redmine_name":  "Z朱世增",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "陈敏",
+                        "open_id":  "ou_e9113bdad08c4da002e9732c3df456de",
+                        "redmine_id":  2391,
+                        "redmine_name":  "C陈敏",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "刘金有",
+                        "open_id":  "ou_2750ebb1675d33cbeec93a1031edd7c7",
+                        "redmine_id":  2400,
+                        "redmine_name":  "L刘金有",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "李辉耀",
+                        "open_id":  "ou_798c605277aabe512e0b098f6530fa36",
+                        "redmine_id":  2905,
+                        "redmine_name":  "L李辉耀",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-1",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-1"
+                    },
+                    {
+                        "feishu_name":  "覃宝华",
+                        "open_id":  "ou_54a03a4879519fd383b565d1fadfef68",
+                        "redmine_id":  2929,
+                        "redmine_name":  "Q覃宝华",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "许柏胜",
+                        "open_id":  "ou_ece4ce72e7c29951f9d4995a7bafa6a4",
+                        "redmine_id":  2955,
+                        "redmine_name":  "X许柏胜",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "彭伟墟",
+                        "open_id":  "ou_ffcc4761bc8552859e5579ff2cd3c9b6",
+                        "redmine_id":  2965,
+                        "redmine_name":  "P彭伟墟",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "黄惊宇",
+                        "open_id":  "ou_fe4be26f6097dcc2126ee23459a10844",
+                        "redmine_id":  3123,
+                        "redmine_name":  "H黄惊宇",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-1",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-1"
+                    },
+                    {
+                        "feishu_name":  "朱志峰",
+                        "open_id":  "ou_daf96c42b8c516827e6bda19264e07a9",
+                        "redmine_id":  3411,
+                        "redmine_name":  "Z朱志峰",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "罗超",
+                        "open_id":  "ou_59661646c182c334bf7f95924b6ea8f8",
+                        "redmine_id":  3448,
+                        "redmine_name":  "L罗超-软件",
+                        "roles":  "软件工程师",
+                        "match_type":  "manual_confirmed",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "郑锡涛",
+                        "open_id":  "ou_c0a7421531c400fb431fab51c37e1244",
+                        "redmine_id":  3473,
+                        "redmine_name":  "Z郑锡涛",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "许飞翔",
+                        "open_id":  "ou_1203e3c1348d628ebdf82d32616e2b43",
+                        "redmine_id":  3636,
+                        "redmine_name":  "X许飞翔",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "黄琦",
+                        "open_id":  "ou_8b305a06d3b49dfdec6646760f21402e",
+                        "redmine_id":  3666,
+                        "redmine_name":  "H黄琦",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-7",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-7"
+                    },
+                    {
+                        "feishu_name":  "潘曙灿",
+                        "open_id":  "ou_70f20c2a0d3e4cdaf74691dcc301972b",
+                        "redmine_id":  3731,
+                        "redmine_name":  "P潘曙灿",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-1",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-1"
+                    },
+                    {
+                        "feishu_name":  "李子耀",
+                        "open_id":  "ou_e0d5fa71b507d00a975192a984201817",
+                        "redmine_id":  3732,
+                        "redmine_name":  "L李子耀",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "李栋",
+                        "open_id":  "ou_6eb152831ba67c20500fa17c6e8db99f",
+                        "redmine_id":  3740,
+                        "redmine_name":  "L李栋",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "刘少华",
+                        "open_id":  "ou_8661a8d288a9688ed1b9b9ebef2fb439",
+                        "redmine_id":  4362,
+                        "redmine_name":  "L刘少华",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "阮宝军",
+                        "open_id":  "ou_d70b420f136b3392ea1310ad1a01bee3",
+                        "redmine_id":  4370,
+                        "redmine_name":  "R阮宝军",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-5",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-5"
+                    },
+                    {
+                        "feishu_name":  "陈小强",
+                        "open_id":  "ou_e5f65df5ecc0791de595390ce3b8fb76",
+                        "redmine_id":  4392,
+                        "redmine_name":  "C陈小强",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-5",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-5"
+                    },
+                    {
+                        "feishu_name":  "梁春荣",
+                        "open_id":  "ou_35ea85638c43adbb6a8f1a13d2553133",
+                        "redmine_id":  4470,
+                        "redmine_name":  "L梁春荣",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "张丽俊",
+                        "open_id":  "ou_fe700bfd9cad45f916bbe278e4e42e3d",
+                        "redmine_id":  4490,
+                        "redmine_name":  "Z张丽俊",
+                        "roles":  "软件工程师/软件项目负责人(SPL)",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "于钦源",
+                        "open_id":  "ou_88461b74c5d42c80b249b2b132e2708b",
+                        "redmine_id":  4610,
+                        "redmine_name":  "Y于钦源",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "何磊武",
+                        "open_id":  "ou_ab79c074b0a87c934d52222b48ffeec9",
+                        "redmine_id":  4836,
+                        "redmine_name":  "H何磊武",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-7",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-7"
+                    },
+                    {
+                        "feishu_name":  "黄年添",
+                        "open_id":  "ou_5ec657d8013326053c69403b6b656eab",
+                        "redmine_id":  4839,
+                        "redmine_name":  "H黄年添",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "何兴国",
+                        "open_id":  "ou_fa061a34b1ac6143c7a0ce4d99ef2cf8",
+                        "redmine_id":  4897,
+                        "redmine_name":  "H何兴国",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "温勇强",
+                        "open_id":  "ou_c5fd95dc2ccdfc723d62a79646e7f3d7",
+                        "redmine_id":  4898,
+                        "redmine_name":  "W温勇强",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "刘晓龙",
+                        "open_id":  "ou_f5b8a1dd962d574fb99b874a5c686420",
+                        "redmine_id":  4917,
+                        "redmine_name":  "L刘晓龙",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "颜塘森",
+                        "open_id":  "ou_bfce1e17e91c9a2c2dc853bbb768f11c",
+                        "redmine_id":  5109,
+                        "redmine_name":  "Y颜塘森",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-5",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-5"
+                    },
+                    {
+                        "feishu_name":  "李锐标",
+                        "open_id":  "ou_6f4bca6068b2a598d92344e8e56d8ecf",
+                        "redmine_id":  5253,
+                        "redmine_name":  "L李锐标",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-7",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-7"
+                    },
+                    {
+                        "feishu_name":  "刘亮",
+                        "open_id":  "ou_d6c5c3619f23bbfcbff6d594dd769108",
+                        "redmine_id":  5736,
+                        "redmine_name":  "L刘亮",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "刘亚韩",
+                        "open_id":  "ou_2a00334674559e10b827102e4645bcff",
+                        "redmine_id":  5833,
+                        "redmine_name":  "L刘亚韩",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "梁昌荣",
+                        "open_id":  "ou_2623b1d15ea7c95d8c28fc633a63f85b",
+                        "redmine_id":  6206,
+                        "redmine_name":  "L梁昌荣",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "王程",
+                        "open_id":  "ou_7482306202abfa693f1d4d0cfe4bdc48",
+                        "redmine_id":  6388,
+                        "redmine_name":  "W王程",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-5",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-5"
+                    },
+                    {
+                        "feishu_name":  "甘松翘",
+                        "open_id":  "ou_0938d67755d984735d8e3f0ff9c8d937",
+                        "redmine_id":  6905,
+                        "redmine_name":  "G甘松翘",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "黄徽",
+                        "open_id":  "ou_c7db76d64eed3954f274b365618c8a3e",
+                        "redmine_id":  7424,
+                        "redmine_name":  "H黄徽",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "万彦妤",
+                        "open_id":  "ou_a0588018b7ed0081f3e03a6496d79f9f",
+                        "redmine_id":  7474,
+                        "redmine_name":  "W万彦妤",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "Carplay",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-Carplay"
+                    },
+                    {
+                        "feishu_name":  "黄龙虎",
+                        "open_id":  "ou_73f79d26cf41fdc73834f0fcf243c583",
+                        "redmine_id":  7526,
+                        "redmine_name":  "H黄龙虎",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "花晓雨",
+                        "open_id":  "ou_a7817431247ac8fedaf4ab8409062c48",
+                        "redmine_id":  7807,
+                        "redmine_name":  "H花晓雨",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "林永桂",
+                        "open_id":  "ou_d7b6387884ed081d8bc7e96f0b69d21c",
+                        "redmine_id":  8254,
+                        "redmine_name":  "L林永桂",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "张宇航",
+                        "open_id":  "ou_7701530854bec0bc2151dee176dff577",
+                        "redmine_id":  8362,
+                        "redmine_name":  "Z张宇航",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "刘士琦",
+                        "open_id":  "ou_913fdbb17318b8c90ee4e89f5f4f9237",
+                        "redmine_id":  8376,
+                        "redmine_name":  "L刘士琦",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "谢利群",
+                        "open_id":  "ou_b0aebeb26310b64fa86a7f4e2bcf027e",
+                        "redmine_id":  8610,
+                        "redmine_name":  "X谢利群",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-5",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-5"
+                    },
+                    {
+                        "feishu_name":  "叶坤明",
+                        "open_id":  "ou_f604f54e54e6009b9e5ed9a55fe5d374",
+                        "redmine_id":  9215,
+                        "redmine_name":  "Y叶坤明",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "魏桥",
+                        "open_id":  "ou_69313b5020ab7935b0389753585d216a",
+                        "redmine_id":  9295,
+                        "redmine_name":  "W魏桥",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "农世杰",
+                        "open_id":  "ou_a756f4541b6ea8ec693249f9043e22a8",
+                        "redmine_id":  9305,
+                        "redmine_name":  "N农世杰",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "张帅",
+                        "open_id":  "ou_379b33d83289d45ac3575be0dc584dd5",
+                        "redmine_id":  9320,
+                        "redmine_name":  "Z张帅",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    },
+                    {
+                        "feishu_name":  "赵智超",
+                        "open_id":  "ou_d900d010ea0f1f284d60071f5bd697c5",
+                        "redmine_id":  9331,
+                        "redmine_name":  "Z赵智超",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "叶永亮",
+                        "open_id":  "ou_b3ccf33f1148bc08a19ab02da082de3d",
+                        "redmine_id":  9374,
+                        "redmine_name":  "Y叶永亮",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-6",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-6"
+                    },
+                    {
+                        "feishu_name":  "李波",
+                        "open_id":  "ou_d9fdd00d9434435bf969305035422ba2",
+                        "redmine_id":  9426,
+                        "redmine_name":  "L李波--智联",
+                        "roles":  "软件工程师",
+                        "match_type":  "manual_confirmed",
+                        "group":  "APP-3",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-3"
+                    },
+                    {
+                        "feishu_name":  "容家旺",
+                        "open_id":  "ou_04b84279055ec3a4e0b55c86895a879d",
+                        "redmine_id":  9428,
+                        "redmine_name":  "R容家旺",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-4",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-4"
+                    },
+                    {
+                        "feishu_name":  "伍富鸿",
+                        "open_id":  "ou_192788040b31a5c888af1f7d13cbc4b8",
+                        "redmine_id":  9429,
+                        "redmine_name":  "W伍富鸿",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "APP-2",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-APP-2"
+                    },
+                    {
+                        "feishu_name":  "韦俊锦",
+                        "open_id":  "ou_01ce38e6285a296a0bc9f0d7f0061361",
+                        "redmine_id":  9553,
+                        "redmine_name":  "W韦俊锦",
+                        "roles":  "软件工程师",
+                        "match_type":  "exact",
+                        "group":  "AndroidAuto",
+                        "department":  "惠州华阳通用电子有限公司-第二事业部-软件智联二部-AndroidAuto"
+                    }
+                ],
+    "excluded_accounts":  [
+                              {
+                                  "feishu_name":  "罗超",
+                                  "redmine_id":  3979,
+                                  "redmine_name":  "L罗超(项目经理)",
+                                  "roles":  "项目经理",
+                                  "reason":  "按用户确认仅跟进 L罗超-软件 (3448)"
+                              },
+                              {
+                                  "feishu_name":  "李波",
+                                  "redmine_id":  8381,
+                                  "redmine_name":  "L李波--智联",
+                                  "roles":  "软件工程师",
+                                  "reason":  "按用户确认仅使用 L李波--智联 (9426)"
+                              }
+                          ],
+    "unmatched_feishu_members":  [
+                                     {
+                                         "feishu_name":  "詹晓鹏",
+                                         "open_id":  "ou_11bbdd56d90636158d4b67116f1c5f56"
+                                     },
+                                     {
+                                         "feishu_name":  "付欢",
+                                         "open_id":  "ou_0d05dc861f9bbb784bbcd55385a25e8d"
+                                     },
+                                     {
+                                         "feishu_name":  "杜耀添",
+                                         "open_id":  "ou_1c30e75ab0feba0748fb71a8d42ba927"
+                                     },
+                                     {
+                                         "feishu_name":  "刘发兴",
+                                         "open_id":  "ou_4434e25e947d7d46b98298093f7e5345"
+                                     },
+                                     {
+                                         "feishu_name":  "陆培伟",
+                                         "open_id":  "ou_534d5c238b341002a7a9fd92498ec7f2"
+                                     },
+                                     {
+                                         "feishu_name":  "曹坤",
+                                         "open_id":  "ou_9bbf43477f581c508a2870c560311c70"
+                                     },
+                                     {
+                                         "feishu_name":  "刘剑锋",
+                                         "open_id":  "ou_c7fa6c3351aa450b3a9f56b1aa3ee592"
+                                     },
+                                     {
+                                         "feishu_name":  "唐曼婷",
+                                         "open_id":  "ou_6bc4a2ffd19156a90da61a23f8257333"
+                                     },
+                                     {
+                                         "feishu_name":  "熊芳波",
+                                         "open_id":  "ou_a5f031167adcf400def02c82754ff255"
+                                     },
+                                     {
+                                         "feishu_name":  "杨定昆",
+                                         "open_id":  "ou_0cd6ab9fc865a8722e07610aab735abe"
+                                     },
+                                     {
+                                         "feishu_name":  "段华强",
+                                         "open_id":  "ou_ee32216ab249f23d2c1a24389391619f"
+                                     },
+                                     {
+                                         "feishu_name":  "郭一凡",
+                                         "open_id":  "ou_288e3fde194b7f479a7924e33cd32876"
+                                     },
+                                     {
+                                         "feishu_name":  "宁探",
+                                         "open_id":  "ou_c4a301707d4455790cfb3704ec0a6d7b"
+                                     },
+                                     {
+                                         "feishu_name":  "李彬彬",
+                                         "open_id":  "ou_913a09ad972834587b98f935f04e82dd"
+                                     },
+                                     {
+                                         "feishu_name":  "刘捷清",
+                                         "open_id":  "ou_3a7c338d6befe51d3f24d100bf830bc9"
+                                     },
+                                     {
+                                         "feishu_name":  "吴轲翔",
+                                         "open_id":  "ou_ac7ce66a83f64e97798f5a803b0c6b94"
+                                     },
+                                     {
+                                         "feishu_name":  "吴元元",
+                                         "open_id":  "ou_61052c8ffa8438c0ce191360edfcd0bd"
+                                     },
+                                     {
+                                         "feishu_name":  "罗育荣",
+                                         "open_id":  "ou_05495b285d1263788387d0219f0a81da"
+                                     },
+                                     {
+                                         "feishu_name":  "肖博恒",
+                                         "open_id":  "ou_3ead47a9d00dc5d4c8751ff27a5d5367"
+                                     },
+                                     {
+                                         "feishu_name":  "朱天宇",
+                                         "open_id":  "ou_8e88a110009e5a339d0d80ceb8514ac3"
+                                     },
+                                     {
+                                         "feishu_name":  "胡青霞",
+                                         "open_id":  "ou_12fbe0cf6a51fbdf78f9ccb3fdd0c3d6"
+                                     },
+                                     {
+                                         "feishu_name":  "黄定涛",
+                                         "open_id":  "ou_2b32eceac5803db1be923e10dcda6eea"
+                                     }
+                                 ]
+}

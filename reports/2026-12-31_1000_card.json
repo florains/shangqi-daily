@@ -1,0 +1,365 @@
+{
+    "schema":  "2.0",
+    "config":  {
+                   "update_multi":  true,
+                   "width_mode":  "fill",
+                   "summary":  {
+                                   "content":  "HS3102A 智联二部问题跟进：待处理28条（13人）｜客户9条｜昨日未清零5人/8条｜已超期6条"
+                               }
+               },
+    "header":  {
+                   "title":  {
+                                 "tag":  "plain_text",
+                                 "content":  "HS3102A 智联二部问题跟进"
+                             },
+                   "subtitle":  {
+                                    "tag":  "plain_text",
+                                    "content":  "2026-12-31 10:00（数据基准 10:02）"
+                                },
+                   "template":  "blue",
+                   "icon":  {
+                                "tag":  "standard_icon",
+                                "token":  "wiki-bitable_colorful"
+                            }
+               },
+    "body":  {
+                 "direction":  "vertical",
+                 "padding":  "12px 12px 20px 12px",
+                 "vertical_spacing":  "12px",
+                 "elements":  [
+                                  {
+                                      "tag":  "column_set",
+                                      "flex_mode":  "none",
+                                      "horizontal_spacing":  "12px",
+                                      "columns":  [
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "background_style":  "grey-50",
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "2px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "## \u003cfont color=\u0027blue\u0027\u003e28\u003c/font\u003e",
+                                                                               "text_align":  "center"
+                                                                           },
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "\u003cfont color=\u0027grey\u0027\u003e待解决问题数（13人）\u003c/font\u003e",
+                                                                               "text_align":  "center",
+                                                                               "text_size":  "notation"
+                                                                           }
+                                                                       ]
+                                                      },
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "background_style":  "grey-50",
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "2px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "## \u003cfont color=\u0027violet\u0027\u003e9\u003c/font\u003e",
+                                                                               "text_align":  "center"
+                                                                           },
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "\u003cfont color=\u0027grey\u0027\u003e客户问题（Def-来源=客户）\u003c/font\u003e",
+                                                                               "text_align":  "center",
+                                                                               "text_size":  "notation"
+                                                                           }
+                                                                       ]
+                                                      },
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "background_style":  "grey-50",
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "2px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "## \u003cfont color=\u0027blue\u0027\u003e5 / 8\u003c/font\u003e",
+                                                                               "text_align":  "center"
+                                                                           },
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "\u003cfont color=\u0027grey\u0027\u003e昨日未清零（人 / 条）\u003c/font\u003e",
+                                                                               "text_align":  "center",
+                                                                               "text_size":  "notation"
+                                                                           }
+                                                                       ]
+                                                      },
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "background_style":  "grey-50",
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "2px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "## \u003cfont color=\u0027red\u0027\u003e6\u003c/font\u003e",
+                                                                               "text_align":  "center"
+                                                                           },
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "\u003cfont color=\u0027grey\u0027\u003e已超期（\u003c12/31）\u003c/font\u003e",
+                                                                               "text_align":  "center",
+                                                                               "text_size":  "notation"
+                                                                           }
+                                                                       ]
+                                                      }
+                                                  ]
+                                  },
+                                  {
+                                      "tag":  "column_set",
+                                      "flex_mode":  "none",
+                                      "background_style":  "violet-50",
+                                      "columns":  [
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "4px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "**\u003cfont color=\u0027violet\u0027\u003e昨日未清零（12-30 17:10 前存在且仍在本人名下处于 New/InProgress/Reopen，不含 Reject、已转出及新增）\u003c/font\u003e**\n- **徐伟富（3）**：#2955060、#2958577、#2959871\n- **肖勇（2）**：#2957369、#2957385（客户A类）\n- **叶坤明（1）**：#2950861（客户）\n- **张周立（1）**：#2957706\n- **赵智超（1）**：#2959596\n\n**请以下人员优先处理昨日未清零问题：**\n\u003cat id=ou_974cc2bad40c8850e96f7b4e333b1e23\u003e\u003c/at\u003e \u003cat id=ou_efc00b0f1e8a851c5a4e0596ef562993\u003e\u003c/at\u003e \u003cat id=ou_f604f54e54e6009b9e5ed9a55fe5d374\u003e\u003c/at\u003e \u003cat id=ou_c187023c157a6807ee5bdae16d84d1df\u003e\u003c/at\u003e \u003cat id=ou_d900d010ea0f1f284d60071f5bd697c5\u003e\u003c/at\u003e"
+                                                                           }
+                                                                       ]
+                                                      }
+                                                  ]
+                                  },
+                                  {
+                                      "tag":  "table",
+                                      "page_size":  10,
+                                      "row_height":  "auto",
+                                      "row_max_height":  "140px",
+                                      "freeze_first_column":  false,
+                                      "header_style":  {
+                                                           "text_align":  "left",
+                                                           "text_size":  "notation",
+                                                           "background_style":  "grey",
+                                                           "text_color":  "default",
+                                                           "bold":  true,
+                                                           "lines":  1
+                                                       },
+                                      "columns":  [
+                                                      {
+                                                          "name":  "grp",
+                                                          "display_name":  "小组",
+                                                          "data_type":  "text",
+                                                          "width":  "10%"
+                                                      },
+                                                      {
+                                                          "name":  "name",
+                                                          "display_name":  "姓名",
+                                                          "data_type":  "text",
+                                                          "width":  "7%"
+                                                      },
+                                                      {
+                                                          "name":  "c_new",
+                                                          "display_name":  "New",
+                                                          "data_type":  "number",
+                                                          "width":  "6%",
+                                                          "horizontal_align":  "center"
+                                                      },
+                                                      {
+                                                          "name":  "c_ip",
+                                                          "display_name":  "InProgress",
+                                                          "data_type":  "number",
+                                                          "width":  "9%",
+                                                          "horizontal_align":  "center"
+                                                      },
+                                                      {
+                                                          "name":  "c_ro",
+                                                          "display_name":  "Reopen",
+                                                          "data_type":  "number",
+                                                          "width":  "7%",
+                                                          "horizontal_align":  "center"
+                                                      },
+                                                      {
+                                                          "name":  "c_rj",
+                                                          "display_name":  "Reject",
+                                                          "data_type":  "number",
+                                                          "width":  "6%",
+                                                          "horizontal_align":  "center"
+                                                      },
+                                                      {
+                                                          "name":  "c_tot",
+                                                          "display_name":  "待解决问题数",
+                                                          "data_type":  "number",
+                                                          "width":  "10%",
+                                                          "horizontal_align":  "center"
+                                                      },
+                                                      {
+                                                          "name":  "note",
+                                                          "display_name":  "备注",
+                                                          "data_type":  "lark_md",
+                                                          "width":  "45%"
+                                                      }
+                                                  ],
+                                      "rows":  [
+                                                   {
+                                                       "grp":  "AndroidAuto",
+                                                       "name":  "徐伟富",
+                                                       "c_new":  5,
+                                                       "c_ip":  1,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  6,
+                                                       "note":  "**临期1条**（#2955060，1/1到期）；**今日新增2条**（#2960702/#2960711）；共5条 New 未处理"
+                                                   },
+                                                   {
+                                                       "grp":  "Carplay",
+                                                       "name":  "朱志峰",
+                                                       "c_new":  2,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  1,
+                                                       "c_tot":  3,
+                                                       "note":  "\u003cfont color=\u0027red\u0027\u003e**【客户1条·紧急】**\u003c/font\u003e、**CP认证1条**；\u003cfont color=\u0027red\u0027\u003e**已超期1条**\u003c/font\u003e（#2944673，12/22到期，超期9天）、**临期2条**（#2955143 豁免 **Reject待确认** 1/1到期；#2959088 1/2到期待补数据）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-2",
+                                                       "name":  "叶坤明",
+                                                       "c_new":  0,
+                                                       "c_ip":  1,
+                                                       "c_ro":  0,
+                                                       "c_rj":  2,
+                                                       "c_tot":  3,
+                                                       "note":  "\u003cfont color=\u0027red\u0027\u003e**【客户3条·均紧急】已超期2条**\u003c/font\u003e（#2943539 **Reject待确认**超期12天待补HCI日志；#2950861 工厂问题超期7天）；**临期1条**（#2959012 **Reject待确认**，1/2到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "Carplay",
+                                                       "name":  "李栋",
+                                                       "c_new":  2,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  2,
+                                                       "note":  "**CP认证2条·均紧急**（#2960230/#2960235，均 New 未处理，1/5到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-7",
+                                                       "name":  "张周立",
+                                                       "c_new":  2,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  2,
+                                                       "note":  "\u003cfont color=\u0027red\u0027\u003e**【客户1条·紧急】已超期1条**\u003c/font\u003e（#2939643，12/14到期，超期17天待客户补信息）；2条均 New 未处理"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-7",
+                                                       "name":  "李锐标",
+                                                       "c_new":  1,
+                                                       "c_ip":  1,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  2,
+                                                       "note":  "1条 New（#2960315）、1条 InProgress（#2959977），均1/6到期"
+                                                   },
+                                                   {
+                                                       "grp":  "Carplay",
+                                                       "name":  "梁昌荣",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  1,
+                                                       "c_tot":  2,
+                                                       "note":  "**CP认证2条**；**临期1条**（#2955144 豁免 **Reject待确认**，1/1到期）；1条紧急 New 未处理（#2960234，1/5到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "Carplay",
+                                                       "name":  "王志远",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  1,
+                                                       "c_tot":  2,
+                                                       "note":  "**CP认证2条·均紧急**（#2957820 豁免 **Reject待确认**；#2960227 New 未处理，均1/5到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-2",
+                                                       "name":  "肖勇",
+                                                       "c_new":  0,
+                                                       "c_ip":  2,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  2,
+                                                       "note":  "\u003cfont color=\u0027red\u0027\u003e**【客户2条·A类+立刻】已超期2条**\u003c/font\u003e（#2957369/#2957385，12/30到期，超期1天）"
+                                                   },
+                                                   {
+                                                       "grp":  "Carplay",
+                                                       "name":  "潘超强",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  1,
+                                                       "note":  "**CP认证1条·紧急**（#2960232 New 未处理，1/5到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-3",
+                                                       "name":  "许柏胜",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  1,
+                                                       "note":  "**【客户1条·紧急】** 工厂问题 New 未处理（#2960305，1/3到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-3",
+                                                       "name":  "张丽俊",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  1,
+                                                       "note":  "**【客户1条·紧急】** New 未处理（#2960297，1/3到期）"
+                                                   },
+                                                   {
+                                                       "grp":  "APP-3",
+                                                       "name":  "赵智超",
+                                                       "c_new":  1,
+                                                       "c_ip":  0,
+                                                       "c_ro":  0,
+                                                       "c_rj":  0,
+                                                       "c_tot":  1,
+                                                       "note":  "New 未处理（#2959596，1/6到期）"
+                                                   }
+                                               ]
+                                  },
+                                  {
+                                      "tag":  "column_set",
+                                      "flex_mode":  "none",
+                                      "background_style":  "blue-50",
+                                      "columns":  [
+                                                      {
+                                                          "tag":  "column",
+                                                          "width":  "weighted",
+                                                          "weight":  1,
+                                                          "padding":  "12px",
+                                                          "vertical_spacing":  "4px",
+                                                          "elements":  [
+                                                                           {
+                                                                               "tag":  "markdown",
+                                                                               "content":  "**上汽Entry项目当前问题情况如上，要求日清，请各位及时处理**\n\u003cat id=ou_974cc2bad40c8850e96f7b4e333b1e23\u003e\u003c/at\u003e \u003cat id=ou_daf96c42b8c516827e6bda19264e07a9\u003e\u003c/at\u003e \u003cat id=ou_f604f54e54e6009b9e5ed9a55fe5d374\u003e\u003c/at\u003e \u003cat id=ou_6eb152831ba67c20500fa17c6e8db99f\u003e\u003c/at\u003e \u003cat id=ou_c187023c157a6807ee5bdae16d84d1df\u003e\u003c/at\u003e \u003cat id=ou_6f4bca6068b2a598d92344e8e56d8ecf\u003e\u003c/at\u003e \u003cat id=ou_2623b1d15ea7c95d8c28fc633a63f85b\u003e\u003c/at\u003e \u003cat id=ou_bc5b336326f0e6ee0280724ffcc1bbac\u003e\u003c/at\u003e \u003cat id=ou_efc00b0f1e8a851c5a4e0596ef562993\u003e\u003c/at\u003e \u003cat id=ou_b0d21e967a908a04e344db2f0a18e473\u003e\u003c/at\u003e \u003cat id=ou_ece4ce72e7c29951f9d4995a7bafa6a4\u003e\u003c/at\u003e \u003cat id=ou_fe700bfd9cad45f916bbe278e4e42e3d\u003e\u003c/at\u003e \u003cat id=ou_d900d010ea0f1f284d60071f5bd697c5\u003e\u003c/at\u003e"
+                                                                           }
+                                                                       ]
+                                                      }
+                                                  ]
+                                  }
+                              ]
+             }
+}
